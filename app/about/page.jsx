@@ -676,16 +676,16 @@ export default function AboutPage() {
                 title: "Air Freight",
               },
               {
-                src: "/about/hawzim1.png",
+                src: "/hero/sea-freight.jpg",
                 title: "Sea Freight",
               },
               {
-                src: "/about/hawzim1.png",
+                src: "/hero/road-freight.jpg",
                 title: "Road Freight",
               },
               {
-                src: "/about/hawzim1.png",
-                title: "Cargo Handling",
+                src: "/hero/import-export.jpg",
+                title: "Import & Export",
               },
             ].map((item) => (
               <motion.div
