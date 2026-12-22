@@ -312,11 +312,11 @@ Thank you.
           </motion.p>
 
           <motion.div
-           variants={fadeUp}
-  initial="hidden"
-  whileInView="visible"
-  viewport={{ once: true }}
-  className="
+            variants={fadeUp}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            className="
     relative mx-auto max-w-3xl
     px-4 text-center sm:px-6
   "
@@ -1140,7 +1140,7 @@ Thank you.
         " />
 
         <motion.div
-           variants={fadeUp}
+          variants={fadeUp}
           initial="hidden"
           whileInView="visible"
           viewport={viewport}
