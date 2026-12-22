@@ -47,7 +47,7 @@ const MobileNavbar = () => {
             <SheetContent
                 side="right"
                 className="
-                    w-[300px] max-w-[85vw]
+                    w-75 max-w-[85vw]
                     border-l border-[#F2DCE3]
                     bg-white
                     p-0

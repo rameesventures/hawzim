@@ -204,7 +204,7 @@ Thank you.
 
       <section className="
         relative isolate
-        flex min-h-[500px]
+        flex min-h-125
         items-center justify-center
         overflow-hidden
         bg-[#F8F9FC]
@@ -230,7 +230,7 @@ Thank you.
           pointer-events-none absolute
           -left-40 top-0 -z-10
           h-96 w-96 rounded-full
-          bg-[#D94670]/[0.045]
+          bg-[#D94670]/4.5
           blur-[110px]
         " />
 
@@ -238,7 +238,7 @@ Thank you.
           pointer-events-none absolute
           -right-40 bottom-0 -z-10
           h-96 w-96 rounded-full
-          bg-[#173B70]/[0.045]
+          bg-[#173B70]/4.5
           blur-[110px]
         " />
 
@@ -262,7 +262,7 @@ Thank you.
               items-center justify-center
               gap-2 rounded-full
               border border-[#D94670]/20
-              bg-[#D94670]/[0.045]
+              bg-[#D94670]/4.5
               px-4 py-2.5
               text-[10px] font-bold
               uppercase tracking-[0.2em]
@@ -287,7 +287,7 @@ Thank you.
 
             <span className="
               mt-1 block
-              bg-gradient-to-r
+              bg-linear-to-r
               from-[#D94670]
               via-[#B8325A]
               to-[#173B70]
@@ -312,11 +312,14 @@ Thank you.
           </motion.p>
 
           <motion.div
-            variants={fadeUp}
-            className="
-              mt-9 flex flex-wrap
-              items-center justify-center gap-3
-            "
+           variants={fadeUp}
+  initial="hidden"
+  whileInView="visible"
+  viewport={{ once: true }}
+  className="
+    relative mx-auto max-w-3xl
+    px-4 text-center sm:px-6
+  "
           >
             <a
               href="tel:+971545482834"
@@ -537,7 +540,7 @@ Thank you.
             ">
               Tell Us About Your
               <span className="
-                block bg-gradient-to-r
+                block bg-linear-to-r
                 from-[#D94670] to-[#173B70]
                 bg-clip-text text-transparent
               ">
@@ -998,7 +1001,7 @@ Thank you.
             {/* MAP */}
 
             <div className="
-              relative min-h-[320px]
+              relative min-h-80
               bg-[#EEF3FA]
               lg:col-span-3
             ">
@@ -1072,21 +1075,6 @@ Thank you.
                   info@hawzim.com
                 </a>
 
-                <a
-                  href="https://www.hawzim.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="
-                    flex items-center gap-3
-                    text-sm font-medium
-                    text-[#173B70]
-                    hover:text-[#D94670]
-                  "
-                >
-                  <Globe2 size={18} className="text-[#D94670]" />
-                  www.hawzim.com
-                </a>
-
               </div>
 
               <a
@@ -1127,7 +1115,7 @@ Thank you.
 
       <section className="
         relative isolate overflow-hidden
-        bg-[#102B50] py-20 sm:py-24
+         bg-[#EEF2F8] py-20 sm:py-24
       ">
 
         {/* GRID */}
@@ -1138,52 +1126,49 @@ Thank you.
             absolute inset-0 -z-10
           "
           style={{
-            backgroundImage: `
-              linear-gradient(rgba(255,255,255,0.045) 1px, transparent 1px),
-              linear-gradient(90deg, rgba(255,255,255,0.045) 1px, transparent 1px)
-            `,
-            backgroundSize: "45px 45px",
+            backgroundImage:
+              "linear-gradient(rgba(23,59,112,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(23,59,112,0.04) 1px, transparent 1px)",
+            backgroundSize: "44px 44px",
           }}
         />
 
         <div className="
           pointer-events-none absolute
-          -right-32 -top-32 -z-10
-          h-96 w-96 rounded-full
-          bg-[#D94670]/15 blur-[120px]
+          -right-20 top-0
+          h-72 w-72 rounded-full
+          bg-[#D94670]/10 blur-[100px]
         " />
 
         <motion.div
-          variants={fadeUp}
+           variants={fadeUp}
           initial="hidden"
           whileInView="visible"
-          viewport={{ once: true }}
+          viewport={viewport}
           className="
-            relative mx-auto
-            max-w-4xl px-5 text-center
+            relative mx-auto max-w-3xl
+            px-4 text-center sm:px-6
           "
         >
 
           <div className="
-            mx-auto flex h-16 w-16
+           mx-auto flex h-16 w-16
             items-center justify-center
-            rounded-2xl
-            border border-white/10
-            bg-white/10 text-[#F28AA7]
+            rounded-2xl bg-white
+            text-[#D94670] shadow-sm
           ">
             <Package size={30} />
           </div>
 
           <h2 className="
             mt-7 text-3xl font-bold
-            leading-tight text-white
-            sm:text-4xl lg:text-5xl
+            leading-tight text-[#173B70]
+            sm:text-4xl
           ">
             Ready to Move Your Cargo?
 
             <span className="
               mt-2 block
-              bg-gradient-to-r
+              bg-linear-to-r
               from-[#F28AA7] to-[#D94670]
               bg-clip-text text-transparent
             ">
@@ -1192,9 +1177,9 @@ Thank you.
           </h2>
 
           <p className="
-            mx-auto mt-5 max-w-2xl
-            text-sm leading-8
-            text-white/65 sm:text-base
+             mx-auto mt-5 max-w-xl
+            text-sm leading-7
+            text-slate-600 sm:text-base
           ">
             Tell us about your shipment requirements.
             Our team is ready to discuss suitable freight
@@ -1230,14 +1215,14 @@ Thank you.
               className="
                 inline-flex items-center
                 gap-2 rounded-full
-                border border-white/25
-                bg-white/5
-                px-7 py-4
-                text-sm font-bold text-white
-                transition-all duration-300
+                border border-[#173B70]/15
+                bg-white px-7 py-3.5
+                text-sm font-semibold
+                text-[#173B70] transition
                 hover:-translate-y-1
                 hover:border-[#D94670]
-                hover:bg-[#D94670]
+                hover:text-[#D94670]
+                hover:shadow-lg
               "
             >
               <MessageCircle size={17} />

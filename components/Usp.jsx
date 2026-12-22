@@ -11,32 +11,44 @@ import {
   Globe2,
   Headset,
   ArrowUpRight,
+  ShieldCheck,
+  MapPin,
+  PackageCheck,
+  Clock,
 } from "lucide-react";
 
 const leftUsps = [
   {
-    icon: Plane,
+    icon: Globe2,
     number: "01",
-    title: "Air Freight Solutions",
-    tagline: "When time matters, choose the right way to move your cargo.",
+    title: "Worldwide Shipping Coverage",
+    tagline: "Your cargo, connected to 195+ countries and destinations.",
     description:
-      "Air freight coordination from Dubai for businesses moving time-sensitive goods to domestic and international destinations.",
+      "Global freight forwarding support through air, sea and road shipping solutions, connecting businesses to 195+ countries and destinations, subject to route and service availability.",
+  },
+  {
+    icon: ShieldCheck,
+    number: "03",
+    title: "DG Cargo – Dubai to Qatar",
+    tagline: "Specialised road freight coordination for dangerous goods.",
+    description:
+      "Dangerous goods road transport coordination from Dubai to Qatar, subject to cargo classification, required documentation, carrier acceptance and approvals.",
+  },
+  {
+    icon: MapPin,
+    number: "05",
+    title: "Shipment Tracking & Regular Updates",
+    tagline: "Stay informed throughout your cargo journey.",
+    description:
+      "Receive regular shipment updates through email, along with a tracking ID to help you follow your cargo movement.",
   },
   {
     icon: FileCheck,
-    number: "03",
-    title: "Customs Documentation Support",
-    tagline: "Make the documentation process easier to navigate.",
+    number: "07",
+    title: "Without Documentation Hassle",
+    tagline: "Simplifying your shipping experience.",
     description:
-      "Support with shipment documentation and customs clearance coordination, helping businesses prepare for import and export requirements.",
-  },
-  {
-    icon: Globe2,
-    number: "04",
-    title: "Import & Export Coordination",
-    tagline: "Move your business across borders with better coordination.",
-    description:
-      "Logistics coordination for businesses importing goods into or exporting goods from the UAE.",
+      "We help simplify the shipping process by guiding customers through documentation requirements and coordinating the necessary paperwork for their shipments.",
   },
 ];
 
@@ -51,19 +63,27 @@ const rightUsps = [
   },
   {
     icon: Truck,
-    number: "05",
-    title: "Road Freight Network",
-    tagline: "Connect your cargo across the UAE and GCC.",
+    number: "04",
+    title: "Door-to-Door FTL & LTL",
+    tagline: "From pickup to delivery, cargo movement made easier.",
     description:
-      "Road freight coordination for local UAE, GCC and regional cargo movements, subject to route availability.",
+      "Door-to-door freight coordination with Full Truck Load (FTL) and Less Than Truck Load (LTL) options based on your cargo and route requirements.",
+  },
+  {
+    icon: Globe2,
+    number: "06",
+    title: "Dubai to Iraq Freight Forwarding",
+    tagline: "Three transport options. One freight partner.",
+    description:
+      "Air, sea and road freight forwarding support from Dubai to Iraq, with flexible shipping options based on cargo type and delivery requirements.",
   },
   {
     icon: Headset,
-    number: "06",
+    number: "08",
     title: "Personalised Shipment Support",
-    tagline: "Clear communication at every stage of your shipment.",
+    tagline: "Your cargo requirements deserve individual attention.",
     description:
-      "A coordination-focused approach to enquiries, shipment requirements and updates, helping you stay informed throughout the process.",
+      "A coordination-focused approach to enquiries, shipment requirements and updates, helping you stay informed throughout the shipping process.",
   },
 ];
 

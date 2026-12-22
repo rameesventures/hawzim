@@ -87,7 +87,7 @@ const FAQ = () => {
         </div>
 
         {/* FAQ Accordion */}
-        <Accordion type="single"  className="w-full">
+        <Accordion type="single" className="w-full">
           {faqs.map((faq, index) => (
             <AccordionItem
               key={faq.question}

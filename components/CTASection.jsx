@@ -17,9 +17,9 @@ const CTASection = () => {
           className="
             relative overflow-hidden
             rounded-3xl
-            min-h-[340px]
-            sm:min-h-[360px]
-            lg:min-h-[380px]
+            min-h-85
+            sm:min-h-90
+            lg:min-h-95
             border border-[#DCE3ED]
             shadow-[0_20px_60px_rgba(23,59,112,0.15)]
           "
@@ -37,7 +37,7 @@ const CTASection = () => {
           <div
             className="
               absolute inset-0
-              bg-gradient-to-r
+              bg-linear-to-r
               from-[#102B50]/95
               via-[#173B70]/85
               to-[#D94670]/30
@@ -59,10 +59,10 @@ const CTASection = () => {
           <div
             className="
               relative z-10
-              flex min-h-[340px]
+              flex min-h-85
               items-center
-              sm:min-h-[360px]
-              lg:min-h-[380px]
+              sm:min-h-90
+              lg:min-h-95
             "
           >
             <div className="w-full max-w-2xl px-6 py-10 sm:px-10 sm:py-12 lg:px-14">

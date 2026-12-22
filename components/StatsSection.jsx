@@ -12,7 +12,7 @@ import {
 
 const stats = [
     {
-        value: 100,
+        value: 10,
         suffix: "+",
         label: "HAPPY CLIENTS",
         description: "Building lasting business relationships.",
@@ -233,7 +233,7 @@ export default function StatsSection() {
                                 key={stat.label}
                                 className={`
                                     group relative
-                                    min-h-[225px]
+                                    min-h-56.25
                                     overflow-hidden
                                     rounded-2xl
                                     border p-6
@@ -241,14 +241,13 @@ export default function StatsSection() {
                                     hover:-translate-y-1
                                     sm:p-7
 
-                                    ${
-                                        stat.featured
-                                            ? `
+                                    ${stat.featured
+                                        ? `
                                                 border-[#F0C7D3]
                                                 bg-[#FFF5F8]
                                                 shadow-[0_12px_40px_rgba(217,70,112,0.08)]
                                             `
-                                            : `
+                                        : `
                                                 border-[#E2E9F1]
                                                 bg-white
                                                 hover:border-[#F0C7D3]
@@ -268,7 +267,7 @@ export default function StatsSection() {
                                     leading-none
                                     text-[#173B70]/[0.035]
                                     transition-colors duration-500
-                                    group-hover:text-[#D94670]/[0.08]
+                                    group-hover:text-[#D94670]/8
                                 ">
                                     0{index + 1}
                                 </span>
@@ -286,14 +285,13 @@ export default function StatsSection() {
                                         rounded-xl border
                                         transition-all duration-300
 
-                                        ${
-                                            stat.featured
-                                                ? `
+                                        ${stat.featured
+                                            ? `
                                                     border-[#F0C7D3]
                                                     bg-[#FCE5EC]
                                                     text-primary
                                                 `
-                                                : `
+                                            : `
                                                     border-[#E2E9F1]
                                                     bg-[#F5F8FC]
                                                     text-[#173B70]
@@ -309,14 +307,7 @@ export default function StatsSection() {
                                         />
                                     </div>
 
-                                    <ArrowUpRight className="
-                                        h-5 w-5
-                                        text-[#173B70]/30
-                                        transition-all duration-300
-                                        group-hover:-translate-y-1
-                                        group-hover:translate-x-1
-                                        group-hover:text-primary
-                                    " />
+
                                 </div>
 
                                 {/* STAT CONTENT */}

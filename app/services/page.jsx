@@ -229,7 +229,7 @@ const services = [
     subtitle: "International Trade Logistics Support",
     tag: "TRADE LOGISTICS",
 
-    image: "/hero/import-export.jpg",
+    image: "/hero/import-export.png",
     imageAlt: "International cargo pallets prepared for import and export",
 
     icon: PackageCheck,
@@ -395,7 +395,7 @@ function ServicePopup({ service, onClose }) {
         }
       }}
       className="
-        fixed inset-0 z-[200]
+        fixed inset-0 z-200
         flex items-center justify-center
         overflow-y-auto
         bg-[#07172D]/75
@@ -460,9 +460,9 @@ function ServicePopup({ service, onClose }) {
         {/* POPUP IMAGE HEADER */}
 
         <div className="
-          relative h-[170px]
+          relative h-42.5
           shrink-0 overflow-hidden
-          sm:h-[205px] lg:h-[225px]
+          sm:h-51.25 lg:h-56.25
         ">
           <Image
             src={service.image}
@@ -475,7 +475,7 @@ function ServicePopup({ service, onClose }) {
 
           <div className="
             absolute inset-0
-            bg-gradient-to-t
+            bg-linear-to-t
             from-[#07172D]
             via-[#07172D]/35
             to-black/10
@@ -1005,7 +1005,7 @@ export default function ServicesPage() {
             Logistics Solutions
 
             <span className="
-              block bg-gradient-to-r
+              block bg-linear-to-r
               from-[#D94670] to-[#173B70]
               bg-clip-text text-transparent
             ">
@@ -1226,7 +1226,7 @@ export default function ServicesPage() {
 
                     <div className="
                       absolute inset-0
-                      bg-gradient-to-t
+                      bg-linear-to-t
                       from-[#07172D]/85
                       via-[#07172D]/15
                       to-transparent
@@ -1287,7 +1287,7 @@ export default function ServicesPage() {
                     </p>
 
                     <p className="
-                      mt-3 min-h-[72px]
+                      mt-3 min-h-18
                       text-sm leading-7
                       text-slate-600
                     ">

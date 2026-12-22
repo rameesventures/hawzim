@@ -168,7 +168,7 @@ export default function AboutPage() {
           HERO SECTION
       ================================================== */}
 
-      <section className="relative isolate flex min-h-[580px] items-center justify-center overflow-hidden bg-[#F8F9FC] py-24 sm:py-28 lg:py-32">
+      <section className="relative isolate flex min-h-145 items-center justify-center overflow-hidden bg-[#F8F9FC] py-24 sm:py-28 lg:py-32">
 
         {/* GRID BACKGROUND */}
 
@@ -185,9 +185,9 @@ export default function AboutPage() {
 
         {/* SOFT LIGHT EFFECTS */}
 
-        <div className="pointer-events-none absolute -left-40 top-0 -z-10 h-96 w-96 rounded-full bg-[#D94670]/[0.045] blur-[110px]" />
+        <div className="pointer-events-none absolute -left-40 top-0 -z-10 h-96 w-96 rounded-full bg-[#D94670]/4.5 blur-[110px]" />
 
-        <div className="pointer-events-none absolute -right-40 bottom-0 -z-10 h-96 w-96 rounded-full bg-[#173B70]/[0.045] blur-[110px]" />
+        <div className="pointer-events-none absolute -right-40 bottom-0 -z-10 h-96 w-96 rounded-full bg-[#173B70]/4.5 blur-[110px]" />
 
         {/* CONTENT */}
 
@@ -200,7 +200,7 @@ export default function AboutPage() {
 
           <motion.div
             variants={fadeUp}
-            className="mb-6 inline-flex items-center justify-center gap-2 rounded-full border border-[#D94670]/20 bg-[#D94670]/[0.045] px-4 py-2.5 text-[10px] font-bold uppercase tracking-[0.2em] text-[#D94670]"
+            className="mb-6 inline-flex items-center justify-center gap-2 rounded-full border border-[#D94670]/20 bg-[#D94670]/4.5 px-4 py-2.5 text-[10px] font-bold uppercase tracking-[0.2em] text-[#D94670]"
           >
             <Globe2 size={13} />
             About HAWZIM
@@ -212,7 +212,7 @@ export default function AboutPage() {
           >
             Moving Cargo.
 
-            <span className="mt-1 block bg-gradient-to-r from-[#D94670] via-[#B8325A] to-[#173B70] bg-clip-text text-transparent">
+            <span className="mt-1 block bg-linear-to-r from-[#D94670] via-[#B8325A] to-[#173B70] bg-clip-text text-transparent">
               Connecting Markets.
             </span>
           </motion.h1>
@@ -243,10 +243,10 @@ export default function AboutPage() {
             </Link>
 
             <a
-              href="#our-story"
+              href="/services"
               className="inline-flex items-center justify-center gap-2 rounded-full border border-[#173B70]/20 bg-white/60 px-6 py-3.5 text-sm font-bold text-[#173B70] transition-all duration-300 hover:-translate-y-1 hover:border-[#D94670] hover:bg-[#D94670] hover:text-white"
             >
-              Discover Our Story
+              Discover Our Services
               <ArrowRight size={17} />
             </a>
           </motion.div>
@@ -279,11 +279,11 @@ export default function AboutPage() {
             viewport={{ once: true, amount: 0.2 }}
             className="relative"
           >
-            <div className="relative mx-auto max-w-[540px]">
+            <div className="relative mx-auto max-w-135">
 
               <div className="absolute -left-5 -top-5 h-32 w-32 rounded-tl-[40px] border-l-2 border-t-2 border-[#D94670]" />
 
-              <div className="relative aspect-[4/5] overflow-hidden rounded-[32px] bg-[#EAF0F8]">
+              <div className="relative aspect-4/5 overflow-hidden rounded-[32px] bg-[#EAF0F8]">
                 <Image
                   src="/about/hawzim-about.png"
                   alt="HAWZIM shipping and logistics operations"
@@ -330,7 +330,7 @@ export default function AboutPage() {
 
             <h2 className="text-3xl font-bold leading-tight tracking-tight text-[#173B70] sm:text-4xl lg:text-5xl">
               Your Logistics Partner.
-              <span className="mt-1 block bg-gradient-to-r from-[#D94670] to-[#173B70] bg-clip-text text-transparent">
+              <span className="mt-1 block bg-linear-to-r from-[#D94670] to-[#173B70] bg-clip-text text-transparent">
                 Beyond Boundaries.
               </span>
             </h2>
@@ -625,94 +625,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* ==================================================
-          LOGISTICS GALLERY
-      ================================================== */}
-
-      <section className="relative overflow-hidden bg-[#102B50] py-20 sm:py-24">
-
-        <div
-          className="pointer-events-none absolute inset-0"
-          style={{
-            backgroundImage: `
-              linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
-              linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px)
-            `,
-            backgroundSize: "48px 48px",
-          }}
-        />
-
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-
-          <motion.div
-            variants={fadeUp}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, amount: 0.2 }}
-            className="mb-12 text-center"
-          >
-            <SectionLabel>Our Logistics World</SectionLabel>
-
-            <h2 className="mt-4 text-3xl font-bold text-white sm:text-4xl">
-              Connecting Cargo. Moving Business.
-            </h2>
-
-            <p className="mx-auto mt-4 max-w-xl text-sm leading-7 text-white/60 sm:text-base">
-              Explore the different modes of transportation
-              and logistics activities that support cargo movement.
-            </p>
-          </motion.div>
-
-          <motion.div
-            variants={stagger}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, amount: 0.15 }}
-            className="grid grid-cols-2 gap-4 lg:grid-cols-4"
-          >
-            {[
-              {
-                src: "/hero/air-freight.jpg",
-                title: "Air Freight",
-              },
-              {
-                src: "/hero/sea-freight.jpg",
-                title: "Sea Freight",
-              },
-              {
-                src: "/hero/road-freight.jpg",
-                title: "Road Freight",
-              },
-              {
-                src: "/hero/import-export.jpg",
-                title: "Import & Export",
-              },
-            ].map((item) => (
-              <motion.div
-                key={item.title}
-                variants={fadeUp}
-                className="group relative aspect-[4/5] overflow-hidden rounded-2xl bg-white/10"
-              >
-                <Image
-                  src={item.src}
-                  alt={item.title}
-                  fill
-                  sizes="(max-width: 768px) 50vw, 25vw"
-                  className="object-cover transition-transform duration-700 group-hover:scale-110"
-                />
-
-                <div className="absolute inset-0 bg-gradient-to-t from-[#102B50]/90 via-transparent to-transparent opacity-90" />
-
-                <div className="absolute bottom-0 left-0 p-4 sm:p-5">
-                  <h3 className="text-sm font-bold text-white sm:text-base">
-                    {item.title}
-                  </h3>
-                </div>
-              </motion.div>
-            ))}
-          </motion.div>
-        </div>
-      </section>
+     
 
       {/* ==================================================
           LOCATION & CONTACT
@@ -771,17 +684,6 @@ export default function AboutPage() {
                   </a>
                 </div>
 
-                <div className="flex items-center gap-3">
-                  <Globe2 size={19} className="shrink-0 text-[#D94670]" />
-                  <a
-                    href="https://www.hawzim.com"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-sm text-[#65758B] hover:text-[#D94670]"
-                  >
-                    www.hawzim.com
-                  </a>
-                </div>
               </div>
 
               <div className="mt-8 flex flex-wrap gap-3">
@@ -807,7 +709,7 @@ export default function AboutPage() {
 
             {/* DUBAI MAP */}
 
-            <div className="relative h-[300px] overflow-hidden rounded-2xl border border-[#DFE7F1] bg-[#EEF3FA] sm:h-[380px]">
+            <div className="relative h-75 overflow-hidden rounded-2xl border border-[#DFE7F1] bg-[#EEF3FA] sm:h-95">
               <iframe
                 title="Dubai UAE Map"
                 src="https://maps.google.com/maps?q=Dubai%2C%20United%20Arab%20Emirates&t=&z=11&ie=UTF8&iwloc=&output=embed"
@@ -850,7 +752,7 @@ export default function AboutPage() {
 
           <h2 className="mt-7 text-3xl font-bold leading-tight text-[#173B70] sm:text-4xl lg:text-5xl">
             Your Cargo Deserves
-            <span className="block bg-gradient-to-r from-[#D94670] to-[#173B70] bg-clip-text text-transparent">
+            <span className="block bg-linear-to-r from-[#D94670] to-[#173B70] bg-clip-text text-transparent">
               The Right Journey.
             </span>
           </h2>

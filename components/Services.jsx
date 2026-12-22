@@ -56,7 +56,7 @@ const Services = () => {
       name: "Import & Export",
       description:
         "Shipping coordination and logistics support for businesses moving goods into and out of the UAE.",
-      image: "/hero/import-export.jpg",
+      image: "/hero/import-export.png",
       icon: PackageCheck,
       tag: "Trade Coordination",
     },
@@ -155,7 +155,7 @@ const Services = () => {
 
                 {/* Image */}
 
-                <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#EAF0F7]">
+                <div className="relative aspect-4/3 w-full overflow-hidden bg-[#EAF0F7]">
 
                   <Image
                     src={service.image}
@@ -172,7 +172,7 @@ const Services = () => {
 
                   {/* Image Overlay */}
 
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#102D55]/55 via-transparent to-transparent opacity-80" />
+                  <div className="absolute inset-0 bg-linear-to-t from-[#102D55]/55 via-transparent to-transparent opacity-80" />
 
                   {/* Service Icon */}
 
@@ -223,7 +223,7 @@ const Services = () => {
                     {service.name}
                   </h3>
 
-                  <p className="mt-3 min-h-[96px] text-sm leading-6 text-slate-500">
+                  <p className="mt-3 min-h-24 text-sm leading-6 text-slate-500">
                     {service.description}
                   </p>
 

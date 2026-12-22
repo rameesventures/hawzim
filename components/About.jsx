@@ -5,16 +5,12 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import {
-  Plane,
-  Ship,
-  Truck,
-  Globe2,
   FileCheck,
   Handshake,
   ShieldCheck,
   ArrowUpRight,
   Sparkles,
-  PackageCheck,
+
 } from "lucide-react";
 import { motion } from "framer-motion";
 
@@ -82,9 +78,9 @@ const staggerContainer = {
 
 const stats = [
   {
-    value: "03",
+    value: "04",
     title: "Freight Modes",
-    description: "Air, sea and road freight coordination",
+    description: "Air, sea, road and courier freight coordination",
   },
   {
     value: "FCL / LCL",
@@ -131,22 +127,22 @@ const gallery = [
   {
     src: "/about/hawzim1.png",
     alt: "Air freight and aircraft cargo operations",
-    
+
   },
   {
     src: "/about/hawzim2.png",
     alt: "Sea freight container ship at a port",
-   
+
   },
   {
     src: "/about/hawzim3.png",
     alt: "Road freight truck transporting cargo",
-   
+
   },
   {
     src: "/about/hawzim4.png",
     alt: "Cargo handling and warehouse operations",
-    
+
   },
 ];
 
@@ -175,14 +171,14 @@ const About = () => {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
-            className="relative mx-auto w-full max-w-[560px] py-5"
+            className="relative mx-auto w-full max-w-140 py-5"
           >
 
             {/* Main Image Container */}
 
             <div className="relative overflow-hidden rounded-[32px] border border-[#E5EAF1] bg-[#F3F6FA] shadow-[0_25px_70px_rgba(23,59,112,0.14)]">
 
-              <div className="relative aspect-[4/5] w-full">
+              <div className="relative aspect-4/5 w-full">
 
                 <Image
                   src="/about/hawzim-about.png"
@@ -195,7 +191,7 @@ const About = () => {
 
                 {/* Image Overlay */}
 
-                <div className="absolute inset-0 bg-gradient-to-t from-[#102D55]/90 via-[#173B70]/10 to-[#173B70]/15" />
+                <div className="absolute inset-0 bg-linear-to-t from-[#102D55]/90 via-[#173B70]/10 to-[#173B70]/15" />
 
                 {/* Top Label */}
 
@@ -208,7 +204,7 @@ const About = () => {
                   </span>
 
                 </div>
- 
+
               </div>
             </div>
 
@@ -539,11 +535,11 @@ const About = () => {
 
                 {/* Image Overlay */}
 
-                <div className="absolute inset-0 bg-gradient-to-t from-[#173B70]/80 via-transparent to-transparent opacity-80 transition-opacity group-hover:opacity-100" />
+                <div className="absolute inset-0 bg-linear-to-t from-[#173B70]/80 via-transparent to-transparent opacity-80 transition-opacity group-hover:opacity-100" />
 
                 {/* Image Title */}
 
-                
+
 
               </motion.div>
             ))}

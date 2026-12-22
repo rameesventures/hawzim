@@ -80,7 +80,7 @@ const slides = [
             "Shipping coordination and logistics support for businesses moving goods into and out of the UAE.",
         features: ["Import Coordination", "Export Coordination", "Business Shipping Support"],
         icon: PackageCheck,
-        image: "/hero/import-export.jpg",
+        image: "/hero/import-export.png",
         imageAlt: "International import and export cargo",
     },
     {
@@ -150,13 +150,13 @@ const Hero = () => {
     }, []);
 
     return (
-        <section className="relative isolate min-h-[650px] overflow-hidden bg-[#FFFAFC] lg:min-h-[720px]">
+        <section className="relative isolate min-h-162.5 overflow-hidden bg-[#FFFAFC] lg:min-h-180">
 
             {/* BACKGROUND DECORATION */}
             <div className="pointer-events-none absolute -left-40 top-10 h-96 w-96 rounded-full bg-[#D94670]/5 blur-3xl" />
             <div className="pointer-events-none absolute -right-40 bottom-0 h-96 w-96 rounded-full bg-[#173B70]/5 blur-3xl" />
 
-            <div className="relative mx-auto grid min-h-[650px] max-w-7xl items-center gap-12 px-5 py-16 sm:px-8 lg:min-h-[720px] lg:grid-cols-2 lg:gap-10 lg:px-6">
+            <div className="relative mx-auto grid min-h-162.5 max-w-7xl items-center gap-12 px-5 py-16 sm:px-8 lg:min-h-180 lg:grid-cols-2 lg:gap-10 lg:px-6">
 
                 {/* LEFT CONTENT */}
                 <div className="relative z-10 order-2 lg:order-1">
@@ -242,7 +242,7 @@ const Hero = () => {
 
                 {/* RIGHT IMAGE */}
                 <div className="relative order-1 lg:order-2">
-                    <div className="relative mx-auto aspect-[4/3] w-full max-w-[600px] overflow-hidden rounded-[32px] bg-[#173B70] shadow-2xl shadow-[#173B70]/15">
+                    <div className="relative mx-auto aspect-4/3 w-full max-w-150 overflow-hidden rounded-[32px] bg-[#173B70] shadow-2xl shadow-[#173B70]/15">
 
                         <AnimatePresence mode="wait">
                             <motion.div
@@ -259,7 +259,7 @@ const Hero = () => {
                                     className="h-full w-full object-cover"
                                 />
 
-                                <div className="absolute inset-0 bg-gradient-to-t from-[#102B50]/75 via-transparent to-[#102B50]/10" />
+                                <div className="absolute inset-0 bg-linear-to-t from-[#102B50]/75 via-transparent to-[#102B50]/10" />
                             </motion.div>
                         </AnimatePresence>
 
@@ -287,9 +287,9 @@ const Hero = () => {
                     </div>
 
                     {/* DECORATIVE CIRCLE */}
-                    <div className="pointer-events-none absolute -right-5 -top-5 -z-10 h-28 w-28 rounded-full border-[18px] border-[#D94670]/10" />
+                    <div className="pointer-events-none absolute -right-5 -top-5 -z-10 h-28 w-28 rounded-full border-18 border-[#D94670]/10" />
 
-                 
+
                 </div>
             </div>
 
@@ -304,11 +304,10 @@ const Hero = () => {
                             onClick={() => setActiveSlide(index)}
                             aria-label={`Go to slide ${index + 1}`}
                             aria-current={activeSlide === index ? "true" : undefined}
-                            className={`h-2.5 rounded-full transition-all duration-300 ${
-                                activeSlide === index
+                            className={`h-2.5 rounded-full transition-all duration-300 ${activeSlide === index
                                     ? "w-9 bg-primary"
                                     : "w-2.5 bg-[#173B70]/20 hover:bg-[#D94670]/50"
-                            }`}
+                                }`}
                         />
                     ))}
                 </div>

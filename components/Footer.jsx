@@ -130,7 +130,7 @@ const Footer = () => {
 
               <div>
                 <h3 className="font-heading text-2xl text-[#F28BA7]">
-                  Air · Sea
+                  Air · Sea · Road
                 </h3>
 
                 <p

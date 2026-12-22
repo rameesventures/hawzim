@@ -146,7 +146,7 @@ export default function Testimonials() {
 
         <div className="mt-10 text-center">
 
-          <div className="mx-auto mb-4 h-px max-w-24 bg-gradient-to-r from-transparent via-primary/60 to-transparent" />
+          <div className="mx-auto mb-4 h-px max-w-24 bg-linear-to-r from-transparent via-primary/60 to-transparent" />
 
           <p className="
             text-xs

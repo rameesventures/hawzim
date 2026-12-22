@@ -166,7 +166,7 @@ const blogs = [
         title: "Important Documents to Prepare for International Shipping",
         description:
             "Get familiar with commonly required shipping documents and why accurate documentation matters for cargo movement.",
-        image: "/hero/import-export.jpg",
+        image: "/hero/import-export.png",
         icon: BookOpen,
         readTime: "6 min read",
         intro:
@@ -289,7 +289,7 @@ function BlogPopup({ blog, onClose }) {
                 onMouseDown={(event) => {
                     if (event.target === event.currentTarget) onClose();
                 }}
-                className="fixed inset-0 z-[1000] flex items-center justify-center bg-[#07182E]/75 p-0 backdrop-blur-sm sm:p-5 lg:p-8"
+                className="fixed inset-0 z-1000 flex items-center justify-center bg-[#07182E]/75 p-0 backdrop-blur-sm sm:p-5 lg:p-8"
                 role="presentation"
             >
                 <motion.div
@@ -329,7 +329,7 @@ function BlogPopup({ blog, onClose }) {
                     {/* SCROLLABLE POPUP BODY */}
                     <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain">
                         {/* ARTICLE HERO IMAGE */}
-                        <div className="relative h-[230px] w-full overflow-hidden sm:h-[340px] lg:h-[390px]">
+                        <div className="relative h-57.5 w-full overflow-hidden sm:h-85 lg:h-97.5">
                             <Image
                                 src={blog.image}
                                 alt={blog.title}
@@ -339,7 +339,7 @@ function BlogPopup({ blog, onClose }) {
                                 className="object-cover"
                             />
 
-                            <div className="absolute inset-0 bg-gradient-to-t from-[#0A2343]/90 via-[#0A2343]/20 to-transparent" />
+                            <div className="absolute inset-0 bg-linear-to-t from-[#0A2343]/90 via-[#0A2343]/20 to-transparent" />
 
                             <div className="absolute bottom-0 left-0 right-0 p-6 sm:p-10 lg:px-14 lg:pb-11">
                                 <span
@@ -420,7 +420,7 @@ function BlogPopup({ blog, onClose }) {
                                                 </h3>
                                             </div>
 
-                                            <div className="space-y-4 pl-0 sm:pl-[52px]">
+                                            <div className="space-y-4 pl-0 sm:pl-13">
                                                 {section.paragraphs.map((paragraph, pIndex) => (
                                                     <p
                                                         key={pIndex}
@@ -747,7 +747,7 @@ export default function BlogsSection() {
                     onClick={() => setSelectedBlog(featuredBlog)}
                     className="group mb-8 grid w-full overflow-hidden rounded-[28px] bg-white text-left shadow-[0_10px_50px_rgba(23,59,112,0.07)] transition-all duration-500 hover:shadow-[0_20px_60px_rgba(23,59,112,0.13)] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#D94670]/30 lg:grid-cols-2"
                 >
-                    <div className="relative min-h-[280px] overflow-hidden sm:min-h-[380px]">
+                    <div className="relative min-h-70 overflow-hidden sm:min-h-95">
                         <Image
                             src={featuredBlog.image}
                             alt={featuredBlog.title}
@@ -757,7 +757,7 @@ export default function BlogsSection() {
                             className="object-cover transition-transform duration-700 group-hover:scale-105"
                         />
 
-                        <div className="absolute inset-0 bg-gradient-to-t from-[#10294D]/70 via-transparent to-transparent" />
+                        <div className="absolute inset-0 bg-linear-to-t from-[#10294D]/70 via-transparent to-transparent" />
 
                         <span
                             className="absolute left-6 top-6 rounded-full px-4 py-2 text-[10px] font-bold tracking-[0.15em] text-white"
@@ -846,7 +846,7 @@ export default function BlogsSection() {
                                         className="object-cover transition-transform duration-700 group-hover:scale-110"
                                     />
 
-                                    <div className="absolute inset-0 bg-gradient-to-t from-[#10294D]/35 to-transparent" />
+                                    <div className="absolute inset-0 bg-linear-to-t from-[#10294D]/35 to-transparent" />
 
                                     <span
                                         className="absolute left-4 top-4 rounded-full px-3 py-2 text-[9px] font-bold tracking-wider text-white"
